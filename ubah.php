@@ -27,18 +27,21 @@ $row_data = mysqli_fetch_array($get_data);
       <!-- Section Form -->
     <section class="py-20 px-20" id="form">
         <div class="flex flex-col justify-center items-center">
+            <!-- Headline Text -->
             <div class="mb-5">
                 <h1 class="text-center font-2xl font-bold mb-2">Formulir Data Sekolah</h1>
                 <p>Silahkan lengkapi formulir di bawah ini dengan data yang valid</p>
             </div>
             <form action="function/edit.php?id_siswa=<?= $id_siswa ?>" method="post" class="container p-5 rounded-2xl border flex flex-col gap-3">
-                <!-- Nama Lengkap -->
+                
+            <!-- Nama Lengkap -->
                 <div class="mb-3 flex flex-col gap-3">
                     <label for="nama_lengkap">Nama Lengkap: </label>
                     <input type="text" name="nama_lengkap" id="nama_lengkap" placeholder="Masukkan Nama Lengkap..."
                         class="p-3 border rounded-xl bg-gray-100 placeholder:text-gray-400"
                         value="<?= $row_data['nama_lengkap']?>">
                 </div>
+
                 <!-- Jenis Kelamin -->
                 <div class="flex flex-col gap-3">
                     <label for="jenis_kelamin">Jenis Kelamin</label>

@@ -20,9 +20,8 @@ include 'function/connect.php'
     <!-- Navbar -->
     <?php include 'components/navbar.php'; ?>
 
-    <!-- Home Section -->
+    <!-- Hero Section -->
     <section class="" id="beranda">
-        <!-- Hero Section -->
         <div class="flex flex-col justify-center items-center py-20 h-[80vh] gap-5">
             <h1>Pendataan Sekolah Lebih Mudah & Cepat</h1>
             <p class="w-1/2 text-center">Sitem digital yang efisien untuk pengumpulan data pendidikan yang terstruktur dan aman. Didesign untuk
@@ -129,6 +128,7 @@ include 'function/connect.php'
                     <input type="text" name="nama_lengkap" id="nama_lengkap" placeholder="Masukkan Nama Lengkap..."
                         class="p-3 border rounded-xl bg-gray-100 placeholder:text-gray-400">
                 </div>
+
                 <!-- Jenis Kelamin -->
                 <div class="flex flex-col gap-3">
                     <label for="jenis_kelamin">Jenis Kelamin</label>
@@ -153,7 +153,7 @@ include 'function/connect.php'
                         class="border p-2 rounded-lg bg-gray-100 placeholder:text-gray-400">
                 </div>
 
-                <!-- No HP -->
+                <!-- No HP & Email -->
                 <div class="flex flex-row gap-3  mb-3">
                     <div class="flex flex-col gap-3 w-full">
                         <label for="no_hp">No HP</label>
